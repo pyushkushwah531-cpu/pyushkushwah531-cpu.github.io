@@ -1,0 +1,2536 @@
+{
+  "version": 1,
+  "updated": "2026-12-25",
+  "quizzes": [
+    {
+      "id": "ssc_polity_01",
+      "exam": "SSC",
+      "subject": "Polity",
+      "title": "भारतीय संविधान — महत्वपूर्ण अनुच्छेद व तथ्य",
+      "lang": "hi",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "भारतीय संविधान को संविधान सभा द्वारा कब अपनाया (अंगीकृत) गया था?",
+          "options": [
+            "15 अगस्त 1947",
+            "26 नवंबर 1949",
+            "26 जनवरी 1950",
+            "9 दिसंबर 1946"
+          ],
+          "ans": 1,
+          "exp": "संविधान सभा ने 26 नवंबर 1949 को संविधान को अपनाया था; इसे 26 जनवरी 1950 को लागू किया गया।"
+        },
+        {
+          "q": "भारतीय संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
+          "options": [
+            "डॉ. राजेंद्र प्रसाद",
+            "जवाहरलाल नेहरू",
+            "डॉ. बी. आर. आंबेडकर",
+            "सरदार वल्लभभाई पटेल"
+          ],
+          "ans": 2,
+          "exp": "डॉ. भीमराव आंबेडकर प्रारूप समिति के अध्यक्ष थे।"
+        },
+        {
+          "q": "मौलिक अधिकार संविधान के किस भाग में वर्णित हैं?",
+          "options": [
+            "भाग II",
+            "भाग III",
+            "भाग IV",
+            "भाग IV-A"
+          ],
+          "ans": 1,
+          "exp": "मौलिक अधिकार संविधान के भाग III (अनुच्छेद 12 से 35) में शामिल हैं।"
+        },
+        {
+          "q": "अनुच्छेद 17 का संबंध किससे है?",
+          "options": [
+            "शिक्षा का अधिकार",
+            "अस्पृश्यता (छुआछूत) का अंत",
+            "धर्म की स्वतंत्रता",
+            "प्रेस की स्वतंत्रता"
+          ],
+          "ans": 1,
+          "exp": "अनुच्छेद 17 अस्पृश्यता का उन्मूलन करता है और इसके आचरण को दंडनीय अपराध बनाता है।"
+        },
+        {
+          "q": "अनुच्छेद 21A किस अधिकार से संबंधित है?",
+          "options": [
+            "जीवन का अधिकार",
+            "6 से 14 वर्ष के बच्चों की निःशुल्क शिक्षा",
+            "शोषण के विरुद्ध अधिकार",
+            "संपत्ति का अधिकार"
+          ],
+          "ans": 1,
+          "exp": "86वें संविधान संशोधन (2002) द्वारा अनुच्छेद 21A जोड़कर शिक्षा के अधिकार को मौलिक अधिकार बनाया गया।"
+        },
+        {
+          "q": "संविधान का कौन-सा अनुच्छेद 'संवैधानिक उपचारों का अधिकार' प्रदान करता है?",
+          "options": [
+            "अनुच्छेद 14",
+            "अनुच्छेद 19",
+            "अनुच्छेद 32",
+            "अनुच्छेद 51A"
+          ],
+          "ans": 2,
+          "exp": "अनुच्छेद 32 के तहत नागरिक मौलिक अधिकारों की रक्षा के लिए सीधे सर्वोच्च न्यायालय जा सकते हैं।"
+        },
+        {
+          "q": "मौलिक कर्तव्य किस संविधान संशोधन द्वारा जोड़े गए थे?",
+          "options": [
+            "42वां संशोधन (1976)",
+            "44वां संशोधन (1978)",
+            "73वां संशोधन (1992)",
+            "86वां संशोधन (2002)"
+          ],
+          "ans": 0,
+          "exp": "स्वर्ण सिंह समिति की सिफारिश पर 42वें संशोधन (1976) द्वारा भाग IV-A (अनुच्छेद 51A) में मौलिक कर्तव्य जोड़े गए।"
+        },
+        {
+          "q": "भारत में वित्तीय आपातकाल किस अनुच्छेद के अंतर्गत लगाया जाता है?",
+          "options": [
+            "अनुच्छेद 352",
+            "अनुच्छेद 356",
+            "अनुच्छेद 360",
+            "अनुच्छेद 368"
+          ],
+          "ans": 2,
+          "exp": "अनुच्छेद 360 वित्तीय आपातकाल से संबंधित है; भारत में यह अभी तक कभी लागू नहीं हुआ है।"
+        },
+        {
+          "q": "संसद में धन विधेयक (Money Bill) की परिभाषा किस अनुच्छेद में है?",
+          "options": [
+            "अनुच्छेद 108",
+            "अनुच्छेद 110",
+            "अनुच्छेद 112",
+            "अनुच्छेद 123"
+          ],
+          "ans": 1,
+          "exp": "अनुच्छेद 110 धन विधेयक को परिभाषित करता है; इसे केवल लोकसभा में ही पेश किया जा सकता है।"
+        },
+        {
+          "q": "राज्य के नीति निदेशक तत्व किस देश के संविधान से लिए गए हैं?",
+          "options": [
+            "अमेरिका",
+            "आयरलैंड",
+            "ब्रिटेन",
+            "ऑस्ट्रेलिया"
+          ],
+          "ans": 1,
+          "exp": "नीति निदेशक तत्व (भाग IV, अनुच्छेद 36-51) आयरलैंड के संविधान से प्रेरित हैं।"
+        },
+        {
+          "q": "भारतीय संविधान लागू कब हुआ था?",
+          "options": [
+            "26 नवंबर 1949",
+            "15 अगस्त 1947",
+            "26 जनवरी 1950",
+            "9 दिसंबर 1946"
+          ],
+          "ans": 2,
+          "exp": "संविधान 26 जनवरी 1950 को लागू हुआ।"
+        },
+        {
+          "q": "संविधान सभा के अध्यक्ष कौन थे?",
+          "options": [
+            "जवाहरलाल नेहरू",
+            "डॉ. राजेंद्र प्रसाद",
+            "सरदार पटेल",
+            "डॉ. अंबेडकर"
+          ],
+          "ans": 1,
+          "exp": "डॉ. राजेंद्र प्रसाद संविधान सभा के अध्यक्ष थे।"
+        },
+        {
+          "q": "समानता का अधिकार किस अनुच्छेद में है?",
+          "options": [
+            "अनुच्छेद 14-18",
+            "अनुच्छेद 19-22",
+            "अनुच्छेद 23-24",
+            "अनुच्छेद 25-28"
+          ],
+          "ans": 0,
+          "exp": "समानता का अधिकार अनुच्छेद 14 से 18 तक है।"
+        },
+        {
+          "q": "राष्ट्रपति का कार्यकाल कितना होता है?",
+          "options": [
+            "4 वर्ष",
+            "5 वर्ष",
+            "6 वर्ष",
+            "7 वर्ष"
+          ],
+          "ans": 1,
+          "exp": "राष्ट्रपति का कार्यकाल 5 वर्ष होता है।"
+        },
+        {
+          "q": "लोकसभा में अधिकतम सदस्य संख्या कितनी है?",
+          "options": [
+            "543",
+            "545",
+            "550",
+            "552"
+          ],
+          "ans": 2,
+          "exp": "104वें संविधान संशोधन अधिनियम (2019) द्वारा 2 आंग्ल-भारतीय मनोनीत सदस्यों का प्रावधान समाप्त होने के बाद लोकसभा की अधिकतम सदस्य संख्या 550 है।"
+        },
+        {
+          "q": "राज्यसभा के सदस्यों का कार्यकाल कितना होता है?",
+          "options": [
+            "4 वर्ष",
+            "5 वर्ष",
+            "6 वर्ष",
+            "2 वर्ष"
+          ],
+          "ans": 2,
+          "exp": "राज्यसभा सदस्य का कार्यकाल 6 वर्ष होता है।"
+        },
+        {
+          "q": "वित्त आयोग का गठन किस अनुच्छेद के तहत होता है?",
+          "options": [
+            "अनुच्छेद 263",
+            "अनुच्छेद 280",
+            "अनुच्छेद 312",
+            "अनुच्छेद 324"
+          ],
+          "ans": 1,
+          "exp": "वित्त आयोग अनुच्छेद 280 के तहत बनता है।"
+        },
+        {
+          "q": "भारतीय संविधान में 'संविधान संशोधन की प्रक्रिया' किस अनुच्छेद में दी गई है?",
+          "options": [
+            "अनुच्छेद 352",
+            "अनुच्छेद 360",
+            "अनुच्छेद 368",
+            "अनुच्छेद 370"
+          ],
+          "ans": 2,
+          "exp": "संविधान के भाग XX के अनुच्छेद 368 में संविधान संशोधन की प्रक्रिया का वर्णन है, जो दक्षिण अफ्रीका के संविधान से ली गई है।"
+        },
+        {
+          "q": "पंचायती राज व्यवस्था को संवैधानिक दर्जा किस संविधान संशोधन द्वारा दिया गया था?",
+          "options": [
+            "42वां संशोधन (1976)",
+            "44वां संशोधन (1978)",
+            "73वां संशोधन (1992)",
+            "74वां संशोधन (1992)"
+          ],
+          "ans": 2,
+          "exp": "73वें संविधान संशोधन अधिनियम (1992) द्वारा पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया गया और 11वीं अनुसूची जोड़ी गई।"
+        },
+        {
+          "q": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति किस अनुच्छेद के अंतर्गत की जाती है?",
+          "options": [
+            "अनुच्छेद 148",
+            "अनुच्छेद 153",
+            "अनुच्छेद 280",
+            "अनुच्छेद 324"
+          ],
+          "ans": 0,
+          "exp": "अनुच्छेद 148 के तहत भारत के राष्ट्रपति द्वारा CAG (नियंत्रक एवं महालेखा परीक्षक) की नियुक्ति की जाती है।"
+        }
+      ]
+    },
+    {
+      "id": "rrb_science_01",
+      "exam": "Railway",
+      "subject": "General Science",
+      "title": "RRB NTPC / Group D — सामान्य विज्ञान सेट 1",
+      "lang": "hi",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "q": "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
+          "options": [
+            "वोल्ट",
+            "एम्पियर",
+            "ओम",
+            "वाट"
+          ],
+          "ans": 1,
+          "exp": "विद्युत धारा का SI मात्रक एम्पियर (A) है।"
+        },
+        {
+          "q": "मनुष्य के रक्त का लाल रंग किस वर्णक (Pigment) के कारण होता है?",
+          "options": [
+            "क्लोरोफिल",
+            "मेलेनिन",
+            "हीमोग्लोबिन",
+            "कैरोटीन"
+          ],
+          "ans": 2,
+          "exp": "रक्त की RBC में मौजूद हीमोग्लोबिन (लौह युक्त प्रोटीन) इसे लाल रंग देता है।"
+        },
+        {
+          "q": "ध्वनि की चाल सबसे अधिक किस माध्यम में होती है?",
+          "options": [
+            "निर्वात",
+            "वायु (गैस)",
+            "जल (द्रव)",
+            "इस्पात (ठोस)"
+          ],
+          "ans": 3,
+          "exp": "ध्वनि यांत्रिक तरंग है, इसलिए यह ठोस (जैसे इस्पात) में सबसे तेज़ चलती है और निर्वात में नहीं चलती।"
+        },
+        {
+          "q": "विटामिन C की कमी से कौन-सा रोग होता है?",
+          "options": [
+            "रतौंधी",
+            "बेरी-बेरी",
+            "स्कर्वी",
+            "रिकेट्स"
+          ],
+          "ans": 2,
+          "exp": "विटामिन C (एस्कॉर्बिक अम्ल) की कमी से स्कर्वी (मसूड़ों से खून आना) रोग होता है।"
+        },
+        {
+          "q": "साधारण नमक का रासायनिक सूत्र क्या है?",
+          "options": [
+            "NaOH",
+            "NaCl",
+            "Na2CO3",
+            "NaHCO3"
+          ],
+          "ans": 1,
+          "exp": "साधारण नमक सोडियम क्लोराइड (NaCl) होता है।"
+        },
+        {
+          "q": "कोशिका का 'पावर हाउस' (Powerhouse of Cell) किसे कहा जाता है?",
+          "options": [
+            "राइबोसोम",
+            "लाइसोसोम",
+            "माइटोकॉन्ड्रिया",
+            "गॉल्जी बॉडी"
+          ],
+          "ans": 2,
+          "exp": "माइटोकॉन्ड्रिया ATP के रूप में ऊर्जा उत्पन्न करता है, इसलिए इसे कोशिका का पावर हाउस कहते हैं।"
+        },
+        {
+          "q": "शुद्ध जल का pH मान लगभग कितना होता है?",
+          "options": [
+            "0",
+            "5",
+            "7",
+            "14"
+          ],
+          "ans": 2,
+          "exp": "शुद्ध जल उदासीन होता है और इसका pH मान 7 होता है।"
+        },
+        {
+          "q": "निम्नलिखित में से कौन-सी अधातु कमरे के तापमान पर द्रव अवस्था में होती है?",
+          "options": [
+            "पारा (Mercury)",
+            "ब्रोमीन (Bromine)",
+            "आयोडीन",
+            "क्लोरीन"
+          ],
+          "ans": 1,
+          "exp": "ब्रोमीन एकमात्र अधातु है जो कमरे के तापमान पर द्रव होती है (पारा एक धातु है)।"
+        },
+        {
+          "q": "सूर्य के प्रकाश में कितने प्रमुख रंग होते हैं?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "ans": 2,
+          "exp": "सूर्य का श्वेत प्रकाश 7 रंगों (VIBGYOR) से मिलकर बना होता है।"
+        },
+        {
+          "q": "बल (Force) का SI मात्रक क्या होता है?",
+          "options": [
+            "जूल",
+            "न्यूटन",
+            "पास्कल",
+            "हर्ट्ज़"
+          ],
+          "ans": 1,
+          "exp": "बल का SI मात्रक न्यूटन (N) है।"
+        },
+        {
+          "q": "पानी का रासायनिक सूत्र क्या है?",
+          "options": [
+            "CO₂",
+            "H₂O",
+            "O₂",
+            "H₂O₂"
+          ],
+          "ans": 1,
+          "exp": "पानी का सूत्र H₂O है।"
+        },
+        {
+          "q": "मानव शरीर में सबसे बड़ी ग्रंथि कौन-सी है?",
+          "options": [
+            "अग्नाशय",
+            "यकृत",
+            "थायरॉयड",
+            "पिट्यूटरी"
+          ],
+          "ans": 1,
+          "exp": "यकृत मानव शरीर की सबसे बड़ी ग्रंथि है।"
+        },
+        {
+          "q": "प्रकाश की चाल निर्वात में कितनी है?",
+          "options": [
+            "3×10⁸ m/s",
+            "3×10⁶ m/s",
+            "1.5×10⁸ m/s",
+            "3×10¹⁰ m/s"
+          ],
+          "ans": 0,
+          "exp": "प्रकाश की चाल 3×10⁸ मीटर/सेकंड है।"
+        },
+        {
+          "q": "पौधों में प्रकाश संश्लेषण कहाँ होता है?",
+          "options": [
+            "माइटोकॉन्ड्रिया",
+            "क्लोरोप्लास्ट",
+            "नाभिक",
+            "राइबोसोम"
+          ],
+          "ans": 1,
+          "exp": "प्रकाश संश्लेषण क्लोरोप्लास्ट में होता है।"
+        },
+        {
+          "q": "मानव हृदय में कितने कक्ष होते हैं?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "ans": 2,
+          "exp": "मानव हृदय में 4 कक्ष होते हैं।"
+        },
+        {
+          "q": "सोडियम का प्रतीक क्या है?",
+          "options": [
+            "S",
+            "So",
+            "Na",
+            "Sd"
+          ],
+          "ans": 2,
+          "exp": "सोडियम का प्रतीक Na है।"
+        },
+        {
+          "q": "ध्वनि की चाल वायु में लगभग कितनी है?",
+          "options": [
+            "232 m/s",
+            "332 m/s",
+            "432 m/s",
+            "532 m/s"
+          ],
+          "ans": 1,
+          "exp": "वायु में ध्वनि की चाल लगभग 332 m/s है।"
+        },
+        {
+          "q": "विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या है?",
+          "options": [
+            "वोल्ट",
+            "एम्पियर",
+            "ओम (Ohm)",
+            "कूलॉम"
+          ],
+          "ans": 2,
+          "exp": "विद्युत प्रतिरोध का SI मात्रक ओम (Ω) होता है।"
+        },
+        {
+          "q": "निम्नलिखित में से कौन-सा विटामिन वसा में घुलनशील (Fat-Soluble) नहीं है?",
+          "options": [
+            "विटामिन A",
+            "विटामिन D",
+            "विटामिन E",
+            "विटामिन B"
+          ],
+          "ans": 3,
+          "exp": "विटामिन B और C जल में घुलनशील होते हैं, जबकि विटामिन A, D, E और K वसा में घुलनशील होते हैं।"
+        },
+        {
+          "q": "वायुमंडलीय दाब (Atmospheric Pressure) को मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+          "options": [
+            "थर्मामीटर",
+            "बैरोमीटर",
+            "हाइग्रोमीटर",
+            "अमीटर"
+          ],
+          "ans": 1,
+          "exp": "वायुमंडलीय दाब मापने के लिए बैरोमीटर (Barometer) का प्रयोग किया जाता है।"
+        }
+      ]
+    },
+    {
+      "id": "neet_bio_cell_01",
+      "exam": "NEET",
+      "subject": "Biology",
+      "title": "Cell: The Unit of Life (NCERT High-Yield)",
+      "lang": "en",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "Who proposed the modified Cell Theory stating 'Omnis cellula-e cellula'?",
+          "options": [
+            "Robert Hooke",
+            "Rudolf Virchow",
+            "Matthias Schleiden",
+            "Theodor Schwann"
+          ],
+          "ans": 1,
+          "exp": "Rudolf Virchow (1855) explained that new cells arise from pre-existing cells."
+        },
+        {
+          "q": "Which organelle is known as the 'Suicidal Bag' of the cell?",
+          "options": [
+            "Ribosome",
+            "Lysosome",
+            "Peroxisome",
+            "Golgi apparatus"
+          ],
+          "ans": 1,
+          "exp": "Lysosomes contain hydrolytic enzymes capable of digesting cellular components."
+        },
+        {
+          "q": "Prokaryotic ribosomes are of which type?",
+          "options": [
+            "80S",
+            "70S",
+            "60S",
+            "40S"
+          ],
+          "ans": 1,
+          "exp": "Prokaryotes possess 70S ribosomes (made of 50S and 30S subunits)."
+        },
+        {
+          "q": "The Fluid Mosaic Model of plasma membrane was proposed by:",
+          "options": [
+            "Singer and Nicolson",
+            "Watson and Crick",
+            "Robert Brown",
+            "Camillo Golgi"
+          ],
+          "ans": 0,
+          "exp": "Singer and Nicolson proposed the Fluid Mosaic Model in 1972."
+        },
+        {
+          "q": "Which of the following is NOT a membrane-bound organelle?",
+          "options": [
+            "Mitochondria",
+            "Ribosome",
+            "Chloroplast",
+            "Endoplasmic Reticulum"
+          ],
+          "ans": 1,
+          "exp": "Ribosomes are non-membrane-bound organelles found in both prokaryotes and eukaryotes."
+        },
+        {
+          "q": "Mitochondrial matrix contains which type of DNA?",
+          "options": [
+            "Single linear DNA",
+            "Single circular DNA",
+            "No DNA",
+            "Z-DNA only"
+          ],
+          "ans": 1,
+          "exp": "Mitochondria are semi-autonomous organelles with their own single circular dsDNA."
+        },
+        {
+          "q": "Which organelle is primarily involved in packaging and glycosylation of proteins?",
+          "options": [
+            "Golgi apparatus",
+            "Vacuole",
+            "Centrosome",
+            "Nucleolus"
+          ],
+          "ans": 0,
+          "exp": "The Golgi apparatus modifies, packages, and forms glycoproteins and glycolipids."
+        },
+        {
+          "q": "The inner membrane of mitochondria folds into structures called:",
+          "options": [
+            "Thylakoids",
+            "Cristae",
+            "Cisternae",
+            "Grana"
+          ],
+          "ans": 1,
+          "exp": "Cristae increase surface area for oxidative phosphorylation and ATP synthesis."
+        },
+        {
+          "q": "Which plastid stores starch?",
+          "options": [
+            "Elaioplast",
+            "Aleuroplast",
+            "Amyloplast",
+            "Chromoplast"
+          ],
+          "ans": 2,
+          "exp": "Amyloplasts store carbohydrates (starch), elaioplasts store oils/fats, and aleuroplasts store proteins."
+        },
+        {
+          "q": "The membrane surrounding the plant vacuole is called:",
+          "options": [
+            "Plasmalemma",
+            "Tonoplast",
+            "Endomembrane",
+            "Cell wall"
+          ],
+          "ans": 1,
+          "exp": "Tonoplast facilitates active transport of ions into the vacuole against concentration gradient."
+        },
+        {
+          "q": "Which organelle is called the 'Powerhouse of the Cell'?",
+          "options": [
+            "Nucleus",
+            "Mitochondria",
+            "Ribosome",
+            "Golgi apparatus"
+          ],
+          "ans": 1,
+          "exp": "Mitochondria generate ATP, hence they are called the powerhouse of the cell."
+        },
+        {
+          "q": "Where does protein synthesis take place?",
+          "options": [
+            "Lysosome",
+            "Ribosome",
+            "Vacuole",
+            "Nucleus"
+          ],
+          "ans": 1,
+          "exp": "Protein synthesis takes place on ribosomes."
+        },
+        {
+          "q": "What is the cell membrane mainly composed of?",
+          "options": [
+            "Proteins only",
+            "Phospholipid bilayer",
+            "Cellulose",
+            "Starch"
+          ],
+          "ans": 1,
+          "exp": "The cell membrane is primarily made up of a phospholipid bilayer with embedded proteins."
+        },
+        {
+          "q": "Where is DNA primarily found in a eukaryotic cell?",
+          "options": [
+            "Cytoplasm",
+            "Nucleus",
+            "Ribosome",
+            "Cell membrane"
+          ],
+          "ans": 1,
+          "exp": "In eukaryotes, DNA is mainly located inside the nucleus."
+        },
+        {
+          "q": "What is the plant cell wall made of?",
+          "options": [
+            "Chitin",
+            "Cellulose",
+            "Protein",
+            "Lipid"
+          ],
+          "ans": 1,
+          "exp": "The plant cell wall is composed mainly of cellulose."
+        },
+        {
+          "q": "What is the main function of the Golgi apparatus?",
+          "options": [
+            "Energy production",
+            "Packaging and secretion",
+            "Protein synthesis",
+            "Cell division"
+          ],
+          "ans": 1,
+          "exp": "The Golgi apparatus primarily performs packaging and secretion of cellular materials."
+        },
+        {
+          "q": "Which is the smallest known cell?",
+          "options": [
+            "Amoeba",
+            "Mycoplasma",
+            "Ostrich egg",
+            "Nerve cell"
+          ],
+          "ans": 1,
+          "exp": "Mycoplasma is the smallest known living cell."
+        },
+        {
+          "q": "What are chromosomes composed of?",
+          "options": [
+            "DNA and proteins",
+            "RNA and lipids",
+            "DNA only",
+            "Proteins only"
+          ],
+          "ans": 0,
+          "exp": "Chromosomes are made up of DNA and histone proteins."
+        },
+        {
+          "q": "How many types of Endoplasmic Reticulum (ER) are there?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "ans": 1,
+          "exp": "There are 2 types: Rough Endoplasmic Reticulum (RER) and Smooth Endoplasmic Reticulum (SER)."
+        },
+        {
+          "q": "Which cell organelle is responsible for the synthesis of lipids and steroid hormones?",
+          "options": [
+            "Rough Endoplasmic Reticulum (RER)",
+            "Smooth Endoplasmic Reticulum (SER)",
+            "Lysosome",
+            "Ribosome"
+          ],
+          "ans": 1,
+          "exp": "Smooth Endoplasmic Reticulum (SER) is the major site for the synthesis of lipids and lipid-like steroidal hormones in animal cells."
+        }
+      ]
+    },
+    {
+      "id": "jee_phy_kinematics_01",
+      "exam": "JEE",
+      "subject": "Physics",
+      "title": "Kinematics & Laws of Motion — Core PYQ Concepts",
+      "lang": "en",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "The slope of a velocity-time (v-t) graph represents:",
+          "options": [
+            "Displacement",
+            "Distance",
+            "Acceleration",
+            "Impulse"
+          ],
+          "ans": 2,
+          "exp": "Acceleration is defined as dv/dt, which equals the slope of the v-t graph."
+        },
+        {
+          "q": "A particle is thrown vertically upward with speed u. What is its acceleration at the highest point? (Take g = 9.8 m/s²)",
+          "options": [
+            "0 m/s²",
+            "9.8 m/s² downward",
+            "9.8 m/s² upward",
+            "4.9 m/s² downward"
+          ],
+          "ans": 1,
+          "exp": "Gravity acts continuously downward with constant acceleration g even when velocity is momentarily zero."
+        },
+        {
+          "q": "For a projectile launched on level ground, horizontal range is maximum at angle:",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "ans": 1,
+          "exp": "Range R = (u² sin 2θ)/g is maximum when sin 2θ = 1, i.e., θ = 45°."
+        },
+        {
+          "q": "The area under a force-time (F-t) graph gives:",
+          "options": [
+            "Work done",
+            "Impulse",
+            "Power",
+            "Kinetic energy"
+          ],
+          "ans": 1,
+          "exp": "Impulse J = ∫ F dt = change in linear momentum."
+        },
+        {
+          "q": "If a ball of mass 2 kg moves with speed 3 m/s, what is its linear momentum?",
+          "options": [
+            "1.5 kg·m/s",
+            "5 kg·m/s",
+            "6 kg·m/s",
+            "9 kg·m/s"
+          ],
+          "ans": 2,
+          "exp": "Momentum p = m × v = 2 × 3 = 6 kg·m/s."
+        },
+        {
+          "q": "Which law of motion defines the qualitative concept of inertia?",
+          "options": [
+            "Newton's First Law",
+            "Newton's Second Law",
+            "Newton's Third Law",
+            "Law of Gravitation"
+          ],
+          "ans": 0,
+          "exp": "Newton's First Law is also called the Law of Inertia."
+        },
+        {
+          "q": "A body travels half the distance with speed v₁ and the remaining half with speed v₂. Its average speed is:",
+          "options": [
+            "(v₁ + v₂)/2",
+            "2v₁v₂ / (v₁ + v₂)",
+            "√(v₁v₂)",
+            "v₁v₂ / (v₁ + v₂)"
+          ],
+          "ans": 1,
+          "exp": "For equal distances, average speed is the harmonic mean: 2v₁v₂ / (v₁ + v₂)."
+        },
+        {
+          "q": "The SI unit of coefficient of static friction (μs) is:",
+          "options": [
+            "N/m",
+            "kg·m/s",
+            "Dimensionless",
+            "N"
+          ],
+          "ans": 2,
+          "exp": "Coefficient of friction is a ratio of two forces (f/N), so it has no units."
+        },
+        {
+          "q": "Which quantity remains constant during uniform circular motion?",
+          "options": [
+            "Velocity",
+            "Acceleration",
+            "Speed",
+            "Momentum"
+          ],
+          "ans": 2,
+          "exp": "In uniform circular motion, direction continuously changes so velocity/acceleration change, while speed stays constant."
+        },
+        {
+          "q": "A car accelerates uniformly from rest to 20 m/s in 4 s. The distance covered is:",
+          "options": [
+            "20 m",
+            "40 m",
+            "60 m",
+            "80 m"
+          ],
+          "ans": 1,
+          "exp": "a = 20/4 = 5 m/s². Distance s = ½ a t² = ½ × 5 × 16 = 40 m."
+        },
+        {
+          "q": "What is the SI unit of velocity?",
+          "options": [
+            "m/s²",
+            "m/s",
+            "m",
+            "s"
+          ],
+          "ans": 1,
+          "exp": "The SI unit of velocity is meters per second (m/s)."
+        },
+        {
+          "q": "What is the SI unit of acceleration?",
+          "options": [
+            "m/s",
+            "m/s²",
+            "m²/s",
+            "kg·m/s"
+          ],
+          "ans": 1,
+          "exp": "The SI unit of acceleration is m/s²."
+        },
+        {
+          "q": "What is the acceleration during free fall near the Earth's surface?",
+          "options": [
+            "9.8 m/s²",
+            "0",
+            "4.9 m/s²",
+            "19.6 m/s²"
+          ],
+          "ans": 0,
+          "exp": "The acceleration due to gravity is g = 9.8 m/s²."
+        },
+        {
+          "q": "In the equation v = u + at, if a = 0, how does velocity behave?",
+          "options": [
+            "Increases",
+            "Decreases",
+            "Remains constant",
+            "Becomes zero"
+          ],
+          "ans": 2,
+          "exp": "When acceleration is zero, velocity remains constant."
+        },
+        {
+          "q": "What type of physical quantity is displacement?",
+          "options": [
+            "Scalar",
+            "Vector",
+            "Both",
+            "None"
+          ],
+          "ans": 1,
+          "exp": "Displacement has both magnitude and direction, so it is a vector quantity."
+        },
+        {
+          "q": "What type of physical quantity is distance?",
+          "options": [
+            "Vector",
+            "Scalar",
+            "Both",
+            "None"
+          ],
+          "ans": 1,
+          "exp": "Distance has only magnitude, so it is a scalar quantity."
+        },
+        {
+          "q": "In the kinematic equation s = ut + ½at², what does 's' represent?",
+          "options": [
+            "Velocity",
+            "Displacement",
+            "Acceleration",
+            "Time"
+          ],
+          "ans": 1,
+          "exp": "In this equation, 's' represents displacement."
+        },
+        {
+          "q": "The area under an acceleration-time (a-t) graph represents:",
+          "options": [
+            "Displacement",
+            "Distance",
+            "Change in velocity",
+            "Impulse"
+          ],
+          "ans": 2,
+          "exp": "Since a = dv/dt, the integral ∫a dt (area under the a-t graph) gives the change in velocity (Δv)."
+        },
+        {
+          "q": "A body is projected vertically upward with velocity u. What is the maximum height attained by it?",
+          "options": [
+            "u/g",
+            "u²/g",
+            "u²/(2g)",
+            "2u/g"
+          ],
+          "ans": 2,
+          "exp": "Using v² = u² - 2gh at the highest point (v = 0), we get h_max = u²/(2g)."
+        },
+        {
+          "q": "According to Newton's Second Law of Motion, the rate of change of linear momentum of a body is directly proportional to:",
+          "options": [
+            "Applied force",
+            "Mass of the body",
+            "Velocity of the body",
+            "Acceleration due to gravity"
+          ],
+          "ans": 0,
+          "exp": "Newton's Second Law states that F = dp/dt; the rate of change of linear momentum is directly proportional to the net applied force."
+        }
+      ]
+    },
+    {
+      "id": "class10_sci_chem_01",
+      "exam": "Class 10th",
+      "subject": "Science",
+      "title": "रासायनिक अभिक्रियाएँ एवं समीकरण (Board Special)",
+      "lang": "hi",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "q": "मैग्नीशियम रिबन को हवा में जलाने से पहले रेगमाल से क्यों साफ किया जाता है?",
+          "options": [
+            "चमकाने के लिए",
+            "ऑक्साइड की परत हटाने के लिए",
+            "वजन कम करने के लिए",
+            "रंग बदलने के लिए"
+          ],
+          "ans": 1,
+          "exp": "मैग्नीशियम पर जमी मैग्नीशियम ऑक्साइड की परत इसे आसानी से जलने से रोकती है।"
+        },
+        {
+          "q": "Zn + CuSO₄ → ZnSO₄ + Cu किस प्रकार की अभिक्रिया है?",
+          "options": [
+            "संयोजन",
+            "वियोजन",
+            "विस्थापन",
+            "द्विविस्थापन"
+          ],
+          "ans": 2,
+          "exp": "अधिक क्रियाशील जिंक (Zn) कॉपर (Cu) को उसके लवण विलयन से विस्थापित कर देता है।"
+        },
+        {
+          "q": "श्वसन (Respiration) किस प्रकार की अभिक्रिया है?",
+          "options": [
+            "ऊष्माक्षेपी (Exothermic)",
+            "ऊष्माशोषी (Endothermic)",
+            "वियोजन",
+            "उदासीनीकरण"
+          ],
+          "ans": 0,
+          "exp": "श्वसन के दौरान ग्लूकोज़ के ऑक्सीकरण से ऊर्जा निकलती है, इसलिए यह ऊष्माक्षेपी अभिक्रिया है।"
+        },
+        {
+          "q": "लोहे पर जंग लगना किसका उदाहरण है?",
+          "options": [
+            "संयोजन",
+            "संक्षारण (Corrosion)",
+            "विकृतगंधिता",
+            "अवक्षेपण"
+          ],
+          "ans": 1,
+          "exp": "नमी और ऑक्सीजन के संपर्क में लोहे पर जंग लगना संक्षारण (Corrosion) कहलाता है।"
+        },
+        {
+          "q": "चिप्स की थैलियों में कौन-सी गैस भरी जाती है ताकि वे खराब न हों?",
+          "options": [
+            "ऑक्सीजन",
+            "हाइड्रोजन",
+            "नाइट्रोजन",
+            "कार्बन डाइऑक्साइड"
+          ],
+          "ans": 2,
+          "exp": "नाइट्रोजन एक अक्रिय गैस है जो तेल/वसा के उपचयन (विकृतगंधिता) को रोकती है।"
+        },
+        {
+          "q": "किसी रासायनिक अभिक्रिया में ऑक्सीजन का जुड़ना क्या कहलाता है?",
+          "options": [
+            "अपचयन (Reduction)",
+            "उपचयन / ऑक्सीकरण (Oxidation)",
+            "उदासीनीकरण",
+            "वियोजन"
+          ],
+          "ans": 1,
+          "exp": "ऑक्सीजन की वृद्धि या हाइड्रोजन की कमी को उपचयन (ऑक्सीकरण) कहते हैं।"
+        },
+        {
+          "q": "बिना बुझे चूने (Quick Lime) का रासायनिक सूत्र क्या है?",
+          "options": [
+            "CaCO₃",
+            "CaO",
+            "Ca(OH)₂",
+            "CaCl₂"
+          ],
+          "ans": 1,
+          "exp": "कैल्शियम ऑक्साइड (CaO) को बिना बुझा चूना कहते हैं।"
+        },
+        {
+          "q": "सूर्य के प्रकाश की उपस्थिति में AgCl किस रंग का हो जाता है?",
+          "options": [
+            "हरा",
+            "धूसर (Grey)",
+            "लाल",
+            "नीला"
+          ],
+          "ans": 1,
+          "exp": "प्रकाश के कारण सिल्वर क्लोराइड का वियोजन होकर धूसर (Grey) सिल्वर बन जाता है।"
+        },
+        {
+          "q": "रासायनिक समीकरण को संतुलित करने का आधार कौन-सा नियम है?",
+          "options": [
+            "ऊर्जा संरक्षण नियम",
+            "द्रव्यमान संरक्षण नियम",
+            "ओम का नियम",
+            "बॉयल का नियम"
+          ],
+          "ans": 1,
+          "exp": "द्रव्यमान संरक्षण नियम के अनुसार अभिकारकों व उत्पादों में प्रत्येक तत्व के परमाणुओं की संख्या बराबर होनी चाहिए।"
+        },
+        {
+          "q": "सफेदी (दीवारों पर पुताई) के बाद चमक किस पदार्थ के बनने से आती है?",
+          "options": [
+            "CaO",
+            "Ca(OH)₂",
+            "CaCO₃",
+            "Na₂CO₃"
+          ],
+          "ans": 2,
+          "exp": "Ca(OH)₂ हवा की CO₂ से अभिक्रिया कर कैल्शियम कार्बोनेट (CaCO₃) की चमकदार परत बनाता है।"
+        },
+        {
+          "q": "अम्ल का pH मान कितना होता है?",
+          "options": [
+            "7 से कम",
+            "7",
+            "7 से अधिक",
+            "14"
+          ],
+          "ans": 0,
+          "exp": "अम्ल का pH 7 से कम होता है।"
+        },
+        {
+          "q": "क्षार का pH मान कितना होता है?",
+          "options": [
+            "7 से कम",
+            "7",
+            "7 से अधिक",
+            "0"
+          ],
+          "ans": 2,
+          "exp": "क्षार का pH 7 से अधिक होता है।"
+        },
+        {
+          "q": "सोडियम हाइड्रॉक्साइड का सूत्र क्या है?",
+          "options": [
+            "NaCl",
+            "NaOH",
+            "Na₂CO₃",
+            "NaHCO₃"
+          ],
+          "ans": 1,
+          "exp": "कास्टिक सोडा NaOH है।"
+        },
+        {
+          "q": "वाशिंग सोडा का सूत्र क्या है?",
+          "options": [
+            "Na₂CO₃·10H₂O",
+            "NaHCO₃",
+            "CaCO₃",
+            "NaCl"
+          ],
+          "ans": 0,
+          "exp": "वाशिंग सोडा Na₂CO₃·10H₂O है।"
+        },
+        {
+          "q": "बेकिंग सोडा का सूत्र क्या है?",
+          "options": [
+            "Na₂CO₃",
+            "NaHCO₃",
+            "NaOH",
+            "Ca(OH)₂"
+          ],
+          "ans": 1,
+          "exp": "बेकिंग सोडा NaHCO₃ है।"
+        },
+        {
+          "q": "जंग का रासायनिक सूत्र क्या है?",
+          "options": [
+            "Fe₂O₃·xH₂O",
+            "FeO",
+            "Fe₃O₄",
+            "FeS"
+          ],
+          "ans": 0,
+          "exp": "जंग जलयोजित फेरिक ऑक्साइड है।"
+        },
+        {
+          "q": "दिए गए विकल्पों में सबसे अधिक अभिक्रियाशील धातु कौन-सी है?",
+          "options": [
+            "सोना",
+            "चाँदी",
+            "पोटैशियम",
+            "ताँबा"
+          ],
+          "ans": 2,
+          "exp": "दिए गए विकल्पों में पोटैशियम सबसे अधिक अभिक्रियाशील धातु है (NCERT सक्रियता श्रेणी के अनुसार)।"
+        },
+        {
+          "q": "प्लास्टर ऑफ पेरिस का सूत्र क्या है?",
+          "options": [
+            "CaSO₄·½H₂O",
+            "CaSO₄·2H₂O",
+            "CaCO₃",
+            "CaO"
+          ],
+          "ans": 0,
+          "exp": "POP का सूत्र CaSO₄·½H₂O है।"
+        },
+        {
+          "q": "हीरा किसका अपररूप है?",
+          "options": [
+            "सिलिकॉन",
+            "कार्बन",
+            "सल्फर",
+            "फॉस्फोरस"
+          ],
+          "ans": 1,
+          "exp": "हीरा कार्बन का अपररूप है।"
+        },
+        {
+          "q": "मेथेन का सूत्र क्या है?",
+          "options": [
+            "C₂H₆",
+            "CH₄",
+            "C₃H₈",
+            "C₂H₄"
+          ],
+          "ans": 1,
+          "exp": "मेथेन CH₄ है।"
+        }
+      ]
+    },
+    {
+      "id": "class12_phy_elec_01",
+      "exam": "Class 12th",
+      "subject": "Physics",
+      "title": "वैद्युत आवेश तथा क्षेत्र (Board + Important)",
+      "lang": "hi",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "विद्युत आवेश (Electric Charge) का SI मात्रक क्या है?",
+          "options": [
+            "वोल्ट",
+            "कूलॉम",
+            "फैरड",
+            "टेस्ला"
+          ],
+          "ans": 1,
+          "exp": "विद्युत आवेश का SI मात्रक कूलॉम (C) होता है।"
+        },
+        {
+          "q": "एक इलेक्ट्रॉन पर आवेश का मान कितना होता है?",
+          "options": [
+            "1.6 × 10⁻¹⁹ C",
+            "-1.6 × 10⁻¹⁹ C",
+            "9.1 × 10⁻³¹ C",
+            "0 C"
+          ],
+          "ans": 1,
+          "exp": "इलेक्ट्रॉन ऋणात्मक रूप से आवेशित कण है जिसका आवेश -1.6 × 10⁻¹⁹ कूलॉम होता है।"
+        },
+        {
+          "q": "विद्युत क्षेत्र की तीव्रता (E) का SI मात्रक क्या है?",
+          "options": [
+            "N·m",
+            "N/C",
+            "C/N",
+            "J/C²"
+          ],
+          "ans": 1,
+          "exp": "विद्युत क्षेत्र E = F/q, अतः इसका मात्रक न्यूटन/कूलॉम (N/C) या वोल्ट/मीटर (V/m) है।"
+        },
+        {
+          "q": "गॉस (Gauss) के नियम के अनुसार किसी बंद पृष्ठ से गुजरने वाला कुल विद्युत फ्लक्स किसके बराबर होता है?",
+          "options": [
+            "q × ε₀",
+            "q / ε₀",
+            "ε₀ / q",
+            "शून्य"
+          ],
+          "ans": 1,
+          "exp": "गॉस के नियम से Φ = q_in / ε₀ होता है।"
+        },
+        {
+          "q": "विद्युत द्विध्रुव आघूर्ण (Electric Dipole Moment) का मात्रक क्या है?",
+          "options": [
+            "C/m",
+            "C·m",
+            "N/C",
+            "V/m"
+          ],
+          "ans": 1,
+          "exp": "द्विध्रुव आघूर्ण p = q × 2a, इसलिए इसका मात्रक कूलॉम·मीटर (C·m) है।"
+        },
+        {
+          "q": "दो समान बिंदु आवेशों के बीच की दूरी आधी करने पर उनके बीच का बल कितने गुना हो जाएगा?",
+          "options": [
+            "आधा",
+            "2 गुना",
+            "4 गुना",
+            "8 गुना"
+          ],
+          "ans": 2,
+          "exp": "कूलॉम नियम से F ∝ 1/r², इसलिए दूरी r/2 करने पर बल 4 गुना हो जाता है।"
+        },
+        {
+          "q": "किसी खोखले आवेशित चालक गोले के भीतर विद्युत क्षेत्र की तीव्रता होती है:",
+          "options": [
+            "अधिकतम",
+            "शून्य",
+            "अनंत",
+            "समान रूप से बढ़ती है"
+          ],
+          "ans": 1,
+          "exp": "खोखले चालक के भीतर कोई आवेश नहीं होता, इसलिए गॉस नियम से E = 0।"
+        },
+        {
+          "q": "वायु या निर्वात की विद्युतशीलता (ε₀) का मात्रक है:",
+          "options": [
+            "N·m²/C²",
+            "C²/(N·m²)",
+            "C/(N·m)",
+            "V·m"
+          ],
+          "ans": 1,
+          "exp": "ε₀ का मात्रक कूलॉम² / (न्यूटन·मीटर²) या F/m होता है।"
+        },
+        {
+          "q": "विद्युत क्षेत्र रेखाएँ एक-दूसरे को कभी क्यों नहीं काटतीं?",
+          "options": [
+            "क्योंकि वे समानांतर होती हैं",
+            "क्योंकि कटान बिंदु पर दो दिशाएँ संभव नहीं",
+            "क्योंकि आवेश शून्य होता है",
+            "क्योंकि वे बंद लूप बनाती हैं"
+          ],
+          "ans": 1,
+          "exp": "एक ही बिंदु पर विद्युत क्षेत्र की दो दिशाएँ होना असंभव है।"
+        },
+        {
+          "q": "आवेश के क्वांटमीकरण (Quantization) का सूत्र क्या है?",
+          "options": [
+            "Q = n/e",
+            "Q = ne",
+            "Q = e/n",
+            "Q = n²e"
+          ],
+          "ans": 1,
+          "exp": "किसी वस्तु पर आवेश हमेशा मूल आवेश e का पूर्णांक गुणज (Q = ±ne) होता है।"
+        },
+        {
+          "q": "विद्युत विभव का SI मात्रक क्या है?",
+          "options": [
+            "कूलॉम",
+            "वोल्ट",
+            "फैरड",
+            "ओम"
+          ],
+          "ans": 1,
+          "exp": "विद्युत विभव का मात्रक वोल्ट है।"
+        },
+        {
+          "q": "धारिता का SI मात्रक क्या है?",
+          "options": [
+            "हेनरी",
+            "फैरड",
+            "वेबर",
+            "टेस्ला"
+          ],
+          "ans": 1,
+          "exp": "धारिता का मात्रक फैरड है।"
+        },
+        {
+          "q": "कूलॉम नियम में बल किसके व्युत्क्रमानुपाती होता है?",
+          "options": [
+            "r",
+            "r²",
+            "1/r",
+            "1/r²"
+          ],
+          "ans": 3,
+          "exp": "बल दूरी के वर्ग के व्युत्क्रमानुपाती होता है।"
+        },
+        {
+          "q": "एक प्रोटॉन पर आवेश कितना होता है?",
+          "options": [
+            "-1.6×10⁻¹⁹ C",
+            "+1.6×10⁻¹⁹ C",
+            "0",
+            "9.1×10⁻³¹ C"
+          ],
+          "ans": 1,
+          "exp": "प्रोटॉन पर +1.6×10⁻¹⁹ C आवेश होता है।"
+        },
+        {
+          "q": "विद्युत फ्लक्स का मात्रक क्या है?",
+          "options": [
+            "N·m²/C",
+            "N/C",
+            "V",
+            "C"
+          ],
+          "ans": 0,
+          "exp": "विद्युत फ्लक्स का मात्रक N·m²/C है।"
+        },
+        {
+          "q": "समविभव पृष्ठ पर कार्य कितना होता है?",
+          "options": [
+            "अधिकतम",
+            "शून्य",
+            "ऋणात्मक",
+            "अनंत"
+          ],
+          "ans": 1,
+          "exp": "समविभव पृष्ठ पर कार्य शून्य होता है।"
+        },
+        {
+          "q": "समानांतर प्लेट संधारित्र की धारिता किस पर निर्भर करती है?",
+          "options": [
+            "क्षेत्रफल",
+            "दूरी",
+            "परावैद्युत",
+            "सभी"
+          ],
+          "ans": 3,
+          "exp": "धारिता क्षेत्रफल, दूरी और परावैद्युत तीनों पर निर्भर करती है।"
+        },
+        {
+          "q": "श्रेणी क्रम में संधारित्रों की कुल धारिता कैसी होती है?",
+          "options": [
+            "बढ़ती है",
+            "घटती है",
+            "स्थिर",
+            "शून्य"
+          ],
+          "ans": 1,
+          "exp": "श्रेणी क्रम में कुल धारिता घटती है।"
+        },
+        {
+          "q": "विद्युत क्षेत्र रेखाएँ कहाँ से शुरू होती हैं?",
+          "options": [
+            "ऋण आवेश",
+            "धन आवेश",
+            "दोनों से",
+            "कहीं से नहीं"
+          ],
+          "ans": 1,
+          "exp": "क्षेत्र रेखाएँ धन आवेश से शुरू होती हैं।"
+        },
+        {
+          "q": "1 eV बराबर कितने जूल होता है?",
+          "options": [
+            "1.6×10⁻¹⁹ J",
+            "1.6×10¹⁹ J",
+            "9.1×10⁻³¹ J",
+            "1 J"
+          ],
+          "ans": 0,
+          "exp": "1 eV = 1.6×10⁻¹⁹ जूल होता है।"
+        }
+      ]
+    },
+    {
+      "id": "mp_gk_01",
+      "exam": "MP Exams",
+      "subject": "MP GK",
+      "title": "मध्य प्रदेश सामान्य ज्ञान (MPPSC / Police / Patwari)",
+      "lang": "hi",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "q": "मध्य प्रदेश राज्य का गठन किस तिथि को हुआ था?",
+          "options": [
+            "15 अगस्त 1947",
+            "26 जनवरी 1950",
+            "1 नवंबर 1956",
+            "1 नवंबर 2000"
+          ],
+          "ans": 2,
+          "exp": "राज्य पुनर्गठन अधिनियम के तहत 1 नवंबर 1956 को मध्य प्रदेश की स्थापना हुई (1 नवंबर 2000 को छत्तीसगढ़ अलग हुआ)।"
+        },
+        {
+          "q": "मध्य प्रदेश की राजधानी भोपाल कब बनी थी?",
+          "options": [
+            "1947",
+            "1956",
+            "1972",
+            "2000"
+          ],
+          "ans": 1,
+          "exp": "1956 में मध्य प्रदेश के गठन के साथ ही भोपाल राजधानी बनी (जिला 1972 में बना)।"
+        },
+        {
+          "q": "मध्य प्रदेश का राजकीय वृक्ष कौन-सा है?",
+          "options": [
+            "पीपल",
+            "नीम",
+            "बरगद (वट वृक्ष)",
+            "सागौन"
+          ],
+          "ans": 2,
+          "exp": "1 नवंबर 1981 को बरगद को मध्य प्रदेश का राजकीय वृक्ष घोषित किया गया।"
+        },
+        {
+          "q": "मध्य प्रदेश का सबसे बड़ा राष्ट्रीय उद्यान कौन-सा है?",
+          "options": [
+            "बांधवगढ़ राष्ट्रीय उद्यान",
+            "कान्हा किसली राष्ट्रीय उद्यान",
+            "पेंच राष्ट्रीय उद्यान",
+            "सतपुड़ा राष्ट्रीय उद्यान"
+          ],
+          "ans": 1,
+          "exp": "मंडला/बालाघाट जिले में स्थित कान्हा किसली (लगभग 940 वर्ग किमी) मध्य प्रदेश का सबसे बड़ा राष्ट्रीय उद्यान है।"
+        },
+        {
+          "q": "नर्मदा नदी का उद्गम स्थल मध्य प्रदेश के किस स्थान से होता है?",
+          "options": [
+            "पचमढ़ी",
+            "अमरकंटक",
+            "महू",
+            "बेतूल"
+          ],
+          "ans": 1,
+          "exp": "नर्मदा नदी अनूपपुर जिले के अमरकंटक (मैकल पर्वत श्रेणी) से निकलती है।"
+        },
+        {
+          "q": "प्रसिद्ध खजुराहो के मंदिर किस वंश के शासकों ने बनवाए थे?",
+          "options": [
+            "परमार वंश",
+            "चंदेल वंश",
+            "मौर्य वंश",
+            "सिंधिया वंश"
+          ],
+          "ans": 1,
+          "exp": "छतरपुर जिले में स्थित खजुराहो के मंदिरों का निर्माण चंदेल राजाओं (950–1050 ई.) ने कराया था।"
+        },
+        {
+          "q": "मध्य प्रदेश का 'सफेद शेरों की भूमि' किस क्षेत्र/जिले को कहा जाता है?",
+          "options": [
+            "ग्वालियर",
+            "रीवा",
+            "इंदौर",
+            "उज्जैन"
+          ],
+          "ans": 1,
+          "exp": "विश्व का पहला सफेद शेर 'मोहन' रीवा के महाराजा द्वारा पकड़ा गया था।"
+        },
+        {
+          "q": "मध्य प्रदेश का एकमात्र हिल स्टेशन 'पचमढ़ी' किस जिले में स्थित है?",
+          "options": [
+            "नर्मदापुरम (होशंगाबाद)",
+            "बैतूल",
+            "छिंदवाड़ा",
+            "सागर"
+          ],
+          "ans": 0,
+          "exp": "पचमढ़ी सतपुड़ा पर्वत श्रेणी में नर्मदापुरम जिले में स्थित है और इसे 'सतपुड़ा की रानी' कहते हैं।"
+        },
+        {
+          "q": "महाकालेश्वर ज्योतिर्लिंग मध्य प्रदेश के किस नगर में स्थित है?",
+          "options": [
+            "ओमकारेश्वर",
+            "उज्जैन",
+            "जबलपुर",
+            "इंदौर"
+          ],
+          "ans": 1,
+          "exp": "शिप्रा नदी के तट पर स्थित उज्जैन में प्रसिद्ध महाकालेश्वर ज्योतिर्लिंग है।"
+        },
+        {
+          "q": "सांची का प्रसिद्ध स्तूप किस जिले में स्थित है?",
+          "options": [
+            "विदिशा",
+            "रायसेन",
+            "भोपाल",
+            "धार"
+          ],
+          "ans": 1,
+          "exp": "सम्राट अशोक द्वारा निर्मित सांची का स्तूप रायसेन जिले में स्थित है और यह UNESCO विश्व धरोहर है।"
+        },
+        {
+          "q": "मध्य प्रदेश का सबसे बड़ा जिला क्षेत्रफल में कौन-सा है?",
+          "options": [
+            "शिवपुरी",
+            "इंदौर",
+            "जबलपुर",
+            "ग्वालियर"
+          ],
+          "ans": 0,
+          "exp": "छिंदवाड़ा से पांढुर्णा (अक्टूबर 2023) अलग होकर नया जिला बनने के बाद क्षेत्रफल की दृष्टि से शिवपुरी मध्य प्रदेश का सबसे बड़ा जिला है।"
+        },
+        {
+          "q": "मध्य प्रदेश की सबसे लंबी नदी कौन-सी है?",
+          "options": [
+            "चंबल",
+            "नर्मदा",
+            "बेतवा",
+            "सोन"
+          ],
+          "ans": 1,
+          "exp": "नर्मदा मध्य प्रदेश की सबसे लंबी नदी है।"
+        },
+        {
+          "q": "भोपाल किस झील के लिए प्रसिद्ध है?",
+          "options": [
+            "ऊपरी झील",
+            "डल झील",
+            "चिल्का झील",
+            "पुलिकट झील"
+          ],
+          "ans": 0,
+          "exp": "भोपाल ऊपरी झील के लिए प्रसिद्ध है, इसे झीलों का शहर कहते हैं।"
+        },
+        {
+          "q": "मध्य प्रदेश का राजकीय पशु कौन-सा है?",
+          "options": [
+            "शेर",
+            "बारहसिंगा",
+            "हाथी",
+            "चीता"
+          ],
+          "ans": 1,
+          "exp": "बारहसिंगा मध्य प्रदेश का राजकीय पशु है।"
+        },
+        {
+          "q": "मध्य प्रदेश का राजकीय पक्षी कौन-सा है?",
+          "options": [
+            "मोर",
+            "दूधराज",
+            "तोता",
+            "कबूतर"
+          ],
+          "ans": 1,
+          "exp": "दूधराज (शाह बुलबुल) राजकीय पक्षी है।"
+        },
+        {
+          "q": "इंदौर किस नदी के किनारे स्थित है?",
+          "options": [
+            "नर्मदा",
+            "क्षिप्रा",
+            "कान्ह और सरस्वती",
+            "चंबल"
+          ],
+          "ans": 2,
+          "exp": "इंदौर कान्ह और सरस्वती नदी के संगम पर है।"
+        },
+        {
+          "q": "ओंकारेश्वर किस नदी के किनारे है?",
+          "options": [
+            "क्षिप्रा",
+            "नर्मदा",
+            "ताप्ती",
+            "बेतवा"
+          ],
+          "ans": 1,
+          "exp": "ओंकारेश्वर नर्मदा नदी के किनारे है।"
+        },
+        {
+          "q": "मध्य प्रदेश में कुल कितने जिले हैं?",
+          "options": [
+            "50",
+            "52",
+            "55",
+            "58"
+          ],
+          "ans": 2,
+          "exp": "मध्य प्रदेश में वर्तमान में 55 जिले हैं।"
+        },
+        {
+          "q": "ग्वालियर का किला किसने बनवाया था?",
+          "options": [
+            "मान सिंह तोमर",
+            "अकबर",
+            "शिवाजी",
+            "रानी लक्ष्मीबाई"
+          ],
+          "ans": 0,
+          "exp": "ग्वालियर किले का निर्माण मान सिंह तोमर से जुड़ा है।"
+        },
+        {
+          "q": "मध्य प्रदेश का उच्च न्यायालय कहाँ है?",
+          "options": [
+            "भोपाल",
+            "इंदौर",
+            "जबलपुर",
+            "ग्वालियर"
+          ],
+          "ans": 2,
+          "exp": "मध्य प्रदेश उच्च न्यायालय जबलपुर में है।"
+        }
+      ]
+    },
+    {
+      "id": "ssc_history_01",
+      "exam": "SSC",
+      "subject": "History",
+      "title": "मुगल साम्राज्य के महत्वपूर्ण प्रश्न",
+      "lang": "hi",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "मुगल साम्राज्य की स्थापना भारत में किसने की थी?",
+          "options": [
+            "अकबर",
+            "बाबर",
+            "हुमायूँ",
+            "जहाँगीर"
+          ],
+          "ans": 1,
+          "exp": "बाबर ने 1526 ई. में पानीपत के प्रथम युद्ध में इब्राहिम लोदी को हराकर मुगल साम्राज्य की स्थापना की।"
+        },
+        {
+          "q": "पानीपत का प्रथम युद्ध किस वर्ष हुआ था?",
+          "options": [
+            "1527 ई.",
+            "1556 ई.",
+            "1526 ई.",
+            "1540 ई."
+          ],
+          "ans": 2,
+          "exp": "1526 ई. में बाबर और इब्राहिम लोदी के बीच पानीपत का प्रथम युद्ध हुआ था।"
+        },
+        {
+          "q": "अकबर ने दीन-ए-इलाही की शुरुआत किस वर्ष की थी?",
+          "options": [
+            "1582 ई.",
+            "1575 ई.",
+            "1564 ई.",
+            "1605 ई."
+          ],
+          "ans": 0,
+          "exp": "अकबर ने 1582 ई. में दीन-ए-इलाही नामक धार्मिक विचारधारा की शुरुआत की थी।"
+        },
+        {
+          "q": "मुगल प्रशासन में मनसबदारी व्यवस्था को व्यवस्थित रूप से किसने लागू किया था?",
+          "options": [
+            "बाबर",
+            "शाहजहाँ",
+            "औरंगजेब",
+            "अकबर"
+          ],
+          "ans": 3,
+          "exp": "अकबर ने मुगल प्रशासन और सेना को व्यवस्थित करने के लिए मनसबदारी व्यवस्था लागू की थी।"
+        },
+        {
+          "q": "फतेहपुर सीकरी नगर का निर्माण किस मुगल शासक ने करवाया था?",
+          "options": [
+            "हुमायूँ",
+            "अकबर",
+            "जहाँगीर",
+            "शाहजहाँ"
+          ],
+          "ans": 1,
+          "exp": "अकबर ने फतेहपुर सीकरी को अपनी राजधानी बनाया और वहाँ अनेक भवनों का निर्माण करवाया।"
+        },
+        {
+          "q": "मुगल साम्राज्य में चाँदी का रुपया किस शासक ने प्रचलित किया था?",
+          "options": [
+            "अकबर",
+            "बाबर",
+            "शेरशाह सूरी",
+            "औरंगजेब"
+          ],
+          "ans": 2,
+          "exp": "शेरशाह सूरी ने चाँदी का रुपया प्रचलित किया, जिसे बाद में मुगल शासकों ने भी अपनाया।"
+        },
+        {
+          "q": "ताजमहल का निर्माण किस मुगल शासक ने करवाया था?",
+          "options": [
+            "शाहजहाँ",
+            "अकबर",
+            "जहाँगीर",
+            "औरंगजेब"
+          ],
+          "ans": 0,
+          "exp": "शाहजहाँ ने अपनी पत्नी मुमताज महल की स्मृति में ताजमहल का निर्माण करवाया था।"
+        },
+        {
+          "q": "मुगल साम्राज्य का अंतिम शासक कौन था?",
+          "options": [
+            "बहादुर शाह प्रथम",
+            "शाह आलम द्वितीय",
+            "अकबर द्वितीय",
+            "बहादुर शाह द्वितीय"
+          ],
+          "ans": 3,
+          "exp": "बहादुर शाह द्वितीय या बहादुर शाह जफर मुगल साम्राज्य का अंतिम शासक था।"
+        },
+        {
+          "q": "हल्दीघाटी का युद्ध 1576 ई. में किसके बीच हुआ था?",
+          "options": [
+            "अकबर और राणा सांगा",
+            "महाराणा प्रताप और अकबर की सेना",
+            "बाबर और राणा प्रताप",
+            "शेरशाह सूरी और महाराणा प्रताप"
+          ],
+          "ans": 1,
+          "exp": "1576 ई. में महाराणा प्रताप और अकबर की सेना के बीच हल्दीघाटी का युद्ध हुआ था, जिसमें मुगल सेना का नेतृत्व मानसिंह ने किया था।"
+        },
+        {
+          "q": "किस मुगल शासक ने जजिया कर को समाप्त किया था?",
+          "options": [
+            "औरंगजेब",
+            "जहाँगीर",
+            "अकबर",
+            "शाहजहाँ"
+          ],
+          "ans": 2,
+          "exp": "अकबर ने 1564 ई. में गैर-मुस्लिमों पर लगाया जाने वाला जजिया कर समाप्त कर दिया था।"
+        },
+        {
+          "q": "बाबर ने खानवा का युद्ध किस वर्ष लड़ा था?",
+          "options": [
+            "1526",
+            "1527",
+            "1528",
+            "1529"
+          ],
+          "ans": 1,
+          "exp": "खानवा का युद्ध 1527 में राणा सांगा से हुआ था।"
+        },
+        {
+          "q": "हुमायूँ को किसने हराया था?",
+          "options": [
+            "बाबर",
+            "शेरशाह सूरी",
+            "अकबर",
+            "इब्राहिम लोदी"
+          ],
+          "ans": 1,
+          "exp": "शेरशाह सूरी ने हुमायूँ को हराया था।"
+        },
+        {
+          "q": "अकबर का जन्म कहाँ हुआ था?",
+          "options": [
+            "आगरा",
+            "अमरकोट",
+            "दिल्ली",
+            "फतेहपुर सीकरी"
+          ],
+          "ans": 1,
+          "exp": "अकबर का जन्म अमरकोट में हुआ था।"
+        },
+        {
+          "q": "जहाँगीर के समय किस अंग्रेज ने भारत यात्रा की थी?",
+          "options": [
+            "वास्को डी गामा",
+            "कैप्टन हॉकिन्स",
+            "क्लाइव",
+            "वारेन हेस्टिंग्स"
+          ],
+          "ans": 1,
+          "exp": "कैप्टन हॉकिन्स जहाँगीर के दरबार में आया था।"
+        },
+        {
+          "q": "शाहजहाँ का मूल नाम क्या था?",
+          "options": [
+            "खुर्रम",
+            "सलीम",
+            "औरंगजेब",
+            "दारा शिकोह"
+          ],
+          "ans": 0,
+          "exp": "शाहजहाँ का मूल नाम खुर्रम था।"
+        },
+        {
+          "q": "औरंगजेब ने किस सिख गुरु को मृत्युदंड दिया था?",
+          "options": [
+            "गुरु नानक",
+            "गुरु तेग बहादुर",
+            "गुरु गोबिंद सिंह",
+            "गुरु अर्जन देव"
+          ],
+          "ans": 1,
+          "exp": "औरंगजेब ने गुरु तेग बहादुर को मृत्युदंड दिया था।"
+        },
+        {
+          "q": "पानीपत का द्वितीय युद्ध किस वर्ष हुआ था?",
+          "options": [
+            "1526",
+            "1556",
+            "1761",
+            "1576"
+          ],
+          "ans": 1,
+          "exp": "पानीपत का द्वितीय युद्ध 1556 में हुआ था।"
+        },
+        {
+          "q": "अकबर ने इबादत खाना कहाँ बनवाया था?",
+          "options": [
+            "आगरा",
+            "फतेहपुर सीकरी",
+            "दिल्ली",
+            "लाहौर"
+          ],
+          "ans": 1,
+          "exp": "इबादत खाना फतेहपुर सीकरी में था।"
+        },
+        {
+          "q": "मुगल काल में भू-राजस्व व्यवस्था किसने सुधारी थी?",
+          "options": [
+            "बीरबल",
+            "टोडरमल",
+            "मानसिंह",
+            "अबुल फजल"
+          ],
+          "ans": 1,
+          "exp": "टोडरमल ने दहसाला व्यवस्था लागू की थी।"
+        },
+        {
+          "q": "आइन-ए-अकबरी किसने लिखी थी?",
+          "options": [
+            "अबुल फजल",
+            "बदायूँनी",
+            "फैजी",
+            "टोडरमल"
+          ],
+          "ans": 0,
+          "exp": "आइन-ए-अकबरी अबुल फजल ने लिखी थी।"
+        }
+      ]
+    },
+    {
+      "id": "ssc_history_02",
+      "exam": "SSC",
+      "subject": "History",
+      "title": "सिंधु घाटी सभ्यता के महत्वपूर्ण प्रश्न",
+      "lang": "hi",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "सिंधु घाटी सभ्यता का सबसे पहले खोजा गया स्थल कौन-सा था?",
+          "options": [
+            "मोहनजोदड़ो",
+            "लोथल",
+            "हड़प्पा",
+            "कालीबंगा"
+          ],
+          "ans": 2,
+          "exp": "1921 ई. में दयाराम साहनी ने हड़प्पा स्थल की खुदाई की थी।"
+        },
+        {
+          "q": "हड़प्पा सभ्यता की खोज का श्रेय किसे दिया जाता है?",
+          "options": [
+            "राखालदास बनर्जी",
+            "दयाराम साहनी",
+            "जॉन मार्शल",
+            "अलेक्जेंडर कनिंघम"
+          ],
+          "ans": 1,
+          "exp": "दयाराम साहनी ने 1921 ई. में हड़प्पा स्थल की खोज और खुदाई की थी।"
+        },
+        {
+          "q": "सिंधु घाटी सभ्यता का प्रसिद्ध विशाल स्नानागार कहाँ मिला था?",
+          "options": [
+            "लोथल",
+            "हड़प्पा",
+            "धोलावीरा",
+            "मोहनजोदड़ो"
+          ],
+          "ans": 3,
+          "exp": "मोहनजोदड़ो में विशाल स्नानागार मिला है, जो सार्वजनिक स्नान के लिए बनाया गया था।"
+        },
+        {
+          "q": "सिंधु घाटी सभ्यता का प्रमुख बंदरगाह स्थल कौन-सा था?",
+          "options": [
+            "लोथल",
+            "कालीबंगा",
+            "बनावली",
+            "रोपड़"
+          ],
+          "ans": 0,
+          "exp": "गुजरात में स्थित लोथल अपने प्राचीन गोदीवाड़ा या बंदरगाह के लिए प्रसिद्ध है।"
+        },
+        {
+          "q": "कालीबंगा किस विशेष पुरातात्विक खोज के लिए प्रसिद्ध है?",
+          "options": [
+            "विशाल स्नानागार",
+            "जुते हुए खेत के साक्ष्य",
+            "गोदीवाड़ा",
+            "विशाल जलाशय"
+          ],
+          "ans": 1,
+          "exp": "कालीबंगा से जुते हुए खेत के प्राचीन साक्ष्य प्राप्त हुए हैं।"
+        },
+        {
+          "q": "सिंधु घाटी सभ्यता के लोग किस धातु से परिचित नहीं थे?",
+          "options": [
+            "तांबा",
+            "कांसा",
+            "लोहा",
+            "सोना"
+          ],
+          "ans": 2,
+          "exp": "सिंधु सभ्यता के लोग तांबा, कांसा और सोना जानते थे, लेकिन लोहे से परिचित नहीं थे।"
+        },
+        {
+          "q": "सिंधु घाटी सभ्यता की लिपि के बारे में सही कथन कौन-सा है?",
+          "options": [
+            "यह ब्राह्मी लिपि थी",
+            "इसे पूरी तरह पढ़ लिया गया है",
+            "यह केवल संस्कृत में लिखी जाती थी",
+            "यह अभी तक पढ़ी नहीं जा सकी है"
+          ],
+          "ans": 3,
+          "exp": "सिंधु सभ्यता की लिपि अब तक पढ़ी नहीं जा सकी है और इसका अर्थ अनिश्चित है।"
+        },
+        {
+          "q": "मोहनजोदड़ो वर्तमान में किस देश में स्थित है?",
+          "options": [
+            "भारत",
+            "पाकिस्तान",
+            "अफगानिस्तान",
+            "बांग्लादेश"
+          ],
+          "ans": 1,
+          "exp": "मोहनजोदड़ो पाकिस्तान के सिंध प्रांत में स्थित एक प्रमुख हड़प्पा स्थल है।"
+        },
+        {
+          "q": "सिंधु घाटी सभ्यता के नगरों की सबसे प्रमुख विशेषता क्या थी?",
+          "options": [
+            "सुनियोजित नगर व्यवस्था और जल निकासी प्रणाली",
+            "केवल लकड़ी के मकान",
+            "पहाड़ी किले",
+            "गुफाओं में निवास"
+          ],
+          "ans": 0,
+          "exp": "हड़प्पा नगरों में योजनाबद्ध सड़कें और विकसित जल निकासी व्यवस्था प्रमुख विशेषताएँ थीं।"
+        },
+        {
+          "q": "सिंधु घाटी सभ्यता का विशाल जलाशयों और जल प्रबंधन के लिए प्रसिद्ध स्थल कौन-सा है?",
+          "options": [
+            "हड़प्पा",
+            "रोपड़",
+            "धोलावीरा",
+            "आलमगीरपुर"
+          ],
+          "ans": 2,
+          "exp": "गुजरात के धोलावीरा में जल संरक्षण के लिए विशाल जलाशयों और उन्नत जल प्रबंधन के साक्ष्य मिले हैं।"
+        },
+        {
+          "q": "हड़प्पा किस नदी के किनारे स्थित था?",
+          "options": [
+            "सिंधु",
+            "रावी",
+            "झेलम",
+            "चिनाब"
+          ],
+          "ans": 1,
+          "exp": "हड़प्पा रावी नदी के किनारे था।"
+        },
+        {
+          "q": "मोहनजोदड़ो किस नदी के किनारे था?",
+          "options": [
+            "रावी",
+            "सिंधु",
+            "सतलुज",
+            "व्यास"
+          ],
+          "ans": 1,
+          "exp": "मोहनजोदड़ो सिंधु नदी के किनारे था।"
+        },
+        {
+          "q": "लोथल किस राज्य में स्थित है?",
+          "options": [
+            "राजस्थान",
+            "गुजरात",
+            "पंजाब",
+            "हरियाणा"
+          ],
+          "ans": 1,
+          "exp": "लोथल गुजरात में स्थित है।"
+        },
+        {
+          "q": "कालीबंगा किस राज्य में है?",
+          "options": [
+            "गुजरात",
+            "राजस्थान",
+            "हरियाणा",
+            "पंजाब"
+          ],
+          "ans": 1,
+          "exp": "कालीबंगा राजस्थान में है।"
+        },
+        {
+          "q": "धोलावीरा किस राज्य में है?",
+          "options": [
+            "राजस्थान",
+            "गुजरात",
+            "मध्य प्रदेश",
+            "उत्तर प्रदेश"
+          ],
+          "ans": 1,
+          "exp": "धोलावीरा गुजरात के कच्छ में है।"
+        },
+        {
+          "q": "सिंधु सभ्यता के लोग किसकी पूजा करते थे?",
+          "options": [
+            "विष्णु",
+            "पशुपति शिव",
+            "इंद्र",
+            "ब्रह्मा"
+          ],
+          "ans": 1,
+          "exp": "पशुपति मुहर से शिव पूजा के संकेत मिलते हैं।"
+        },
+        {
+          "q": "नर्तकी की कांस्य मूर्ति कहाँ मिली थी?",
+          "options": [
+            "हड़प्पा",
+            "मोहनजोदड़ो",
+            "लोथल",
+            "कालीबंगा"
+          ],
+          "ans": 1,
+          "exp": "नर्तकी की मूर्ति मोहनजोदड़ो से मिली थी।"
+        },
+        {
+          "q": "सिंधु सभ्यता में मकान मुख्य रूप से किससे बने थे?",
+          "options": [
+            "पत्थर",
+            "पक्की ईंट",
+            "लकड़ी",
+            "मिट्टी"
+          ],
+          "ans": 1,
+          "exp": "मकान पक्की ईंटों से बने थे।"
+        },
+        {
+          "q": "रोपड़ किस नदी के किनारे स्थित है?",
+          "options": [
+            "सतलुज",
+            "रावी",
+            "सिंधु",
+            "झेलम"
+          ],
+          "ans": 0,
+          "exp": "रोपड़ सतलुज नदी के किनारे है।"
+        },
+        {
+          "q": "सिंधु घाटी सभ्यता का काल लगभग क्या माना जाता है?",
+          "options": [
+            "2500-1750 ई.पू.",
+            "1500-1000 ई.पू.",
+            "600-300 ई.पू.",
+            "1000-500 ई."
+          ],
+          "ans": 0,
+          "exp": "परिपक्व हड़प्पा काल लगभग 2500-1750 ई.पू. माना जाता है।"
+        }
+      ]
+    },
+    {
+      "id": "ssc_history_ancient_pyq_01",
+      "exam": "SSC",
+      "subject": "History",
+      "title": "प्राचीन भारत का इतिहास - Verified SSC PYQ",
+      "lang": "hi",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "तक्षशिला प्राचीन भारत के किस महाजनपद की राजधानी थी?",
+          "options": [
+            "अवंति",
+            "गांधार",
+            "कंबोज",
+            "कोसल"
+          ],
+          "ans": 1,
+          "exp": "तक्षशिला गांधार महाजनपद की राजधानी थी। (SSC CHSL 2025, 29 Nov, Shift 1)"
+        },
+        {
+          "q": "राजगृह प्राचीन भारत के किस महाजनपद की राजधानी थी?",
+          "options": [
+            "वत्स",
+            "कोसल",
+            "मत्स्य",
+            "मगध"
+          ],
+          "ans": 3,
+          "exp": "राजगृह मगध महाजनपद की प्राचीन राजधानी थी। (SSC CHSL 2025, 28 Nov, Shift 1)"
+        },
+        {
+          "q": "बाणभट्ट द्वारा लिखित ग्रंथ कौन-सा है?",
+          "options": [
+            "धातुपाठ",
+            "कादंबरी",
+            "ऋतुसंहार",
+            "रघुवंश"
+          ],
+          "ans": 1,
+          "exp": "बाणभट्ट ने कादंबरी और हर्षचरित की रचना की थी। (SSC CHSL 2025, 26 Nov, Shift 2)"
+        },
+        {
+          "q": "चंद्रगुप्त मौर्य के दरबार में यूनानी शासक द्वारा भेजा गया राजदूत कौन था?",
+          "options": [
+            "अल-बिरूनी",
+            "इब्न बतूता",
+            "मार्को पोलो",
+            "मेगस्थनीज"
+          ],
+          "ans": 3,
+          "exp": "मेगस्थनीज सेल्यूकस निकेटर का राजदूत था और उसने इंडिका लिखी। (SSC CHSL 2025, 25 Nov, Shift 3)"
+        },
+        {
+          "q": "7वीं शताब्दी ईस्वी में भारत आने वाला चीनी यात्री कौन था?",
+          "options": [
+            "फाह्यान",
+            "ह्वेनसांग",
+            "मेगस्थनीज",
+            "मार्को पोलो"
+          ],
+          "ans": 1,
+          "exp": "ह्वेनसांग 7वीं शताब्दी में भारत आया था। (SSC CHSL 2025, 25 Nov, Shift 2)"
+        },
+        {
+          "q": "समुद्रगुप्त की प्रयाग प्रशस्ति का रचनाकार कौन था?",
+          "options": [
+            "सिमुक",
+            "कालिदास",
+            "हरिषेण",
+            "सिंहविष्णु"
+          ],
+          "ans": 2,
+          "exp": "हरिषेण समुद्रगुप्त का दरबारी कवि और प्रयाग प्रशस्ति का रचनाकार था। (SSC CHSL 2025, 20 Nov, Shift 1)"
+        },
+        {
+          "q": "महापद्म नंद किस महाजनपद में शक्तिशाली शासक के रूप में उभरा?",
+          "options": [
+            "अवंति",
+            "कोसल",
+            "मगध",
+            "वत्स"
+          ],
+          "ans": 2,
+          "exp": "महापद्म नंद मगध में नंद वंश का संस्थापक और शक्तिशाली शासक था। (SSC CHSL 2025, 17 Nov, Shift 1)"
+        },
+        {
+          "q": "बौद्ध वास्तुकला में चैत्य का मुख्य कार्य क्या था?",
+          "options": [
+            "भिक्षुओं के रहने का स्थान",
+            "अनाज भंडारण",
+            "मठ का प्रवेश द्वार",
+            "सामूहिक प्रार्थना और उपासना स्थल"
+          ],
+          "ans": 3,
+          "exp": "चैत्य बौद्ध उपासना और सामूहिक प्रार्थना का स्थल था। (SSC CHSL 2025, 29 Nov, Shift 1)"
+        },
+        {
+          "q": "किस मौर्यकालीन स्थापत्य संरचना के सुंदर नक्काशीदार तोरण प्रसिद्ध हैं?",
+          "options": [
+            "सांची स्तूप",
+            "अमरावती मंदिर",
+            "अजंता गुफाएँ",
+            "नालंदा विश्वविद्यालय"
+          ],
+          "ans": 0,
+          "exp": "सांची स्तूप अपने सुंदर नक्काशीदार तोरणों के लिए प्रसिद्ध है। (SSC CHSL 2025, 27 Nov, Shift 1)"
+        },
+        {
+          "q": "भीतरगाँव का प्रसिद्ध गुप्तकालीन मंदिर किस जिले में स्थित है?",
+          "options": [
+            "झाँसी",
+            "कानपुर",
+            "ग्वालियर",
+            "इलाहाबाद"
+          ],
+          "ans": 1,
+          "exp": "भीतरगाँव का ईंटों से निर्मित प्राचीन मंदिर कानपुर क्षेत्र में स्थित है। (SSC CHSL 2025, 25 Nov, Shift 2)"
+        },
+        {
+          "q": "ग्रीक और भारतीय कला शैलियों के मिश्रण से किस कला का विकास हुआ?",
+          "options": [
+            "मथुरा कला",
+            "अमरावती कला",
+            "गांधार कला",
+            "गुप्त कला"
+          ],
+          "ans": 2,
+          "exp": "गांधार कला में यूनानी और भारतीय कलात्मक विशेषताओं का समन्वय दिखाई देता है। (SSC CHSL 2025, 25 Nov, Shift 1)"
+        },
+        {
+          "q": "द्रविड़ मंदिर स्थापत्य शैली में प्रवेश द्वार के ऊपर बने विशाल द्वार को क्या कहते हैं?",
+          "options": [
+            "गोपुरम",
+            "पाद",
+            "प्रस्तर",
+            "ग्रीवा"
+          ],
+          "ans": 0,
+          "exp": "गोपुरम दक्षिण भारतीय मंदिरों का विशाल प्रवेश द्वार होता है। (SSC CHSL 2025, 22 Nov, Shift 2)"
+        },
+        {
+          "q": "महाबलीपुरम के सात रथों का निर्माण किस पल्लव शासक ने करवाया था?",
+          "options": [
+            "पुलकेशिन प्रथम",
+            "राजेंद्र प्रथम",
+            "सेनगुट्टुवन",
+            "नरसिंहवर्मन"
+          ],
+          "ans": 3,
+          "exp": "पल्लव शासक नरसिंहवर्मन प्रथम के शासनकाल में महाबलीपुरम के रथ मंदिरों का निर्माण हुआ। (SSC CHSL 2025, 21 Nov, Shift 1)"
+        },
+        {
+          "q": "8वीं शताब्दी में निर्मित कैलाश मंदिर किस राज्य में स्थित है?",
+          "options": [
+            "मध्य प्रदेश",
+            "राजस्थान",
+            "महाराष्ट्र",
+            "गुजरात"
+          ],
+          "ans": 2,
+          "exp": "एलोरा का कैलाश मंदिर महाराष्ट्र में स्थित है। (SSC CHSL 2025, 19 Nov, Shift 2)"
+        },
+        {
+          "q": "हड़प्पा सभ्यता का दैमाबाद स्थल किस राज्य में स्थित है?",
+          "options": [
+            "हरियाणा",
+            "पंजाब",
+            "गुजरात",
+            "महाराष्ट्र"
+          ],
+          "ans": 3,
+          "exp": "दैमाबाद हड़प्पा सभ्यता का स्थल महाराष्ट्र में स्थित है। (SSC CHSL 2025, 20 Nov, Shift 1)"
+        },
+        {
+          "q": "ऋग्वेद में लगभग कितने मंत्र या सूक्त हैं?",
+          "options": [
+            "508",
+            "838",
+            "1028",
+            "1508"
+          ],
+          "ans": 2,
+          "exp": "ऋग्वेद में 10 मंडल और लगभग 1028 सूक्त हैं। (SSC CHSL 2025, 22 Nov, Shift 2)"
+        },
+        {
+          "q": "महावीर जैन ने आध्यात्मिक सत्य की खोज में किस आयु में गृह त्याग किया था?",
+          "options": [
+            "25 वर्ष",
+            "30 वर्ष",
+            "35 वर्ष",
+            "40 वर्ष"
+          ],
+          "ans": 1,
+          "exp": "जैन परंपरा के अनुसार महावीर ने 30 वर्ष की आयु में गृह त्याग किया था। (SSC CHSL 2025, 19 Nov, Shift 2)"
+        },
+        {
+          "q": "भारतीय ग्रंथों में भारत नाम का प्रारंभिक उल्लेख किस ग्रंथ में मिलता है?",
+          "options": [
+            "रामायण",
+            "ऋग्वेद",
+            "मेघदूत",
+            "महाभारत"
+          ],
+          "ans": 1,
+          "exp": "ऋग्वेद में भरत जन का उल्लेख मिलता है। (SSC CHSL 2025, 19 Nov, Shift 2)"
+        },
+        {
+          "q": "मौर्य वंश का संस्थापक कौन था?",
+          "options": [
+            "बिंदुसार",
+            "अशोक",
+            "विक्रमादित्य",
+            "चंद्रगुप्त मौर्य"
+          ],
+          "ans": 3,
+          "exp": "चंद्रगुप्त मौर्य ने लगभग 322 ईसा पूर्व मौर्य साम्राज्य की स्थापना की। (SSC MTS 2024, 30 Sep, Shift 1)"
+        },
+        {
+          "q": "राजा हर्षवर्धन के दरबारी कवि कौन थे?",
+          "options": [
+            "वत्सभट्टी",
+            "रविकीर्ति",
+            "कालिदास",
+            "बाणभट्ट"
+          ],
+          "ans": 3,
+          "exp": "बाणभट्ट हर्षवर्धन के दरबारी कवि थे। उन्होंने हर्षचरित की रचना की। (SSC MTS 2024, 30 Sep, Shift 2)"
+        }
+      ]
+    },
+    {
+      "id": "ssc_history_modern_pyq_01",
+      "exam": "SSC",
+      "subject": "History",
+      "title": "आधुनिक भारत का इतिहास - SSC Verified PYQ",
+      "lang": "hi",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "q": "लॉर्ड डलहौजी द्वारा अपनाई गई नीति कौन-सी थी?",
+          "options": [
+            "सर्वोच्चता की नीति",
+            "व्यपगत सिद्धांत (Doctrine of Lapse)",
+            "सहायक संधि",
+            "अहस्तक्षेप की नीति"
+          ],
+          "ans": 1,
+          "exp": "लॉर्ड डलहौजी ने व्यपगत सिद्धांत के आधार पर कई भारतीय रियासतों का ब्रिटिश साम्राज्य में विलय किया था। (SSC CHSL 2025, 29 Nov, Shift 1)"
+        },
+        {
+          "q": "1857 का विद्रोह सैनिकों द्वारा सबसे पहले किस स्थान से शुरू किया गया था?",
+          "options": [
+            "लखनऊ",
+            "बंगाल",
+            "मेरठ",
+            "मद्रास"
+          ],
+          "ans": 2,
+          "exp": "10 मई 1857 को मेरठ में विद्रोह शुरू हुआ और फिर दिल्ली तक फैल गया। (SSC CHSL 2025, 26 Nov, Shift 2)"
+        },
+        {
+          "q": "अंग्रेज अधिकारियों पर हमला करने के कारण मंगल पांडे को किस स्थान पर फाँसी दी गई थी?",
+          "options": [
+            "चंडीगढ़",
+            "बैरकपुर",
+            "दिल्ली",
+            "लखनऊ"
+          ],
+          "ans": 1,
+          "exp": "मंगल पांडे को 8 अप्रैल 1857 को बैरकपुर में फाँसी दी गई थी। (SSC CHSL 2025, 25 Nov, Shift 1)"
+        },
+        {
+          "q": "नील विद्रोह के बाद बंगाल के नील उत्पादकों ने अपना कारोबार किस क्षेत्र में स्थानांतरित किया?",
+          "options": [
+            "बिहार",
+            "महाराष्ट्र",
+            "कर्नाटक",
+            "आंध्र प्रदेश"
+          ],
+          "ans": 0,
+          "exp": "बंगाल में नील विद्रोह के बाद नील की खेती का विस्तार बिहार के क्षेत्रों में हुआ। (SSC CHSL 2025, 20 Nov, Shift 1)"
+        },
+        {
+          "q": "स्वामी विवेकानंद ने शिकागो धर्म संसद में अपना प्रसिद्ध भाषण किस वर्ष दिया था?",
+          "options": [
+            "1893",
+            "1892",
+            "1891",
+            "1890"
+          ],
+          "ans": 0,
+          "exp": "स्वामी विवेकानंद ने 1893 में शिकागो की विश्व धर्म संसद में भाषण दिया था। (SSC CHSL 2024, 11 Jul, Shift 1)"
+        },
+        {
+          "q": "ब्रह्म समाज को पहले किस नाम से जाना जाता था?",
+          "options": [
+            "प्रार्थना समाज",
+            "आर्य समाज",
+            "ब्रह्म सभा",
+            "वेद समाज"
+          ],
+          "ans": 2,
+          "exp": "राजा राममोहन राय ने 1828 में ब्रह्म सभा की स्थापना की थी, जो बाद में ब्रह्म समाज कहलाया। (SSC CHSL 2024, 8 Jul, Shift 1)"
+        },
+        {
+          "q": "बंकिम चंद्र चट्टोपाध्याय का उपन्यास आनंदमठ किस विद्रोह पर आधारित था?",
+          "options": [
+            "पाइका विद्रोह",
+            "संन्यासी विद्रोह",
+            "कूकी विद्रोह",
+            "मोपला विद्रोह"
+          ],
+          "ans": 1,
+          "exp": "आनंदमठ उपन्यास 18वीं शताब्दी के संन्यासी विद्रोह की पृष्ठभूमि पर आधारित है। (SSC CHSL 2024, 5 Jul, Shift 1)"
+        },
+        {
+          "q": "1829 में सती प्रथा को अवैध और दंडनीय घोषित करने वाला नियम किस गवर्नर जनरल ने जारी किया था?",
+          "options": [
+            "लॉर्ड एलेनबरो",
+            "लॉर्ड विलियम बेंटिंक",
+            "लॉर्ड नेपियर",
+            "लॉर्ड मिंटो"
+          ],
+          "ans": 1,
+          "exp": "लॉर्ड विलियम बेंटिंक ने 1829 में बंगाल सती विनियमन XVII द्वारा सती प्रथा पर प्रतिबंध लगाया था। (SSC CHSL 2024, 4 Jul, Shift 1)"
+        },
+        {
+          "q": "आर्य समाज की स्थापना किसने की थी?",
+          "options": [
+            "केशव चंद्र सेन",
+            "रवींद्रनाथ टैगोर",
+            "स्वामी विवेकानंद",
+            "स्वामी दयानंद सरस्वती"
+          ],
+          "ans": 3,
+          "exp": "स्वामी दयानंद सरस्वती ने 1875 में मुंबई में आर्य समाज की स्थापना की थी। (SSC CHSL 2024, 1 Jul, Shift 1)"
+        },
+        {
+          "q": "1928 में दिल्ली के फिरोजशाह कोटला में किस क्रांतिकारी संगठन की स्थापना की गई थी?",
+          "options": [
+            "इंडियन होम रूल सोसाइटी",
+            "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन",
+            "स्वदेश बांधव समिति",
+            "भारत नौजवान सभा"
+          ],
+          "ans": 1,
+          "exp": "1928 में हिंदुस्तान रिपब्लिकन एसोसिएशन का पुनर्गठन करके हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन बनाया गया। (SSC CHSL 2024, 10 Jul, Shift 1)"
+        },
+        {
+          "q": "1919 में महात्मा गांधी ने किस अधिनियम का विरोध किया था, जो नागरिक स्वतंत्रता पर सीधा हमला था?",
+          "options": [
+            "आपराधिक जनजाति अधिनियम",
+            "पिट्स इंडिया एक्ट",
+            "रॉलेट एक्ट",
+            "भारत रक्षा अधिनियम"
+          ],
+          "ans": 2,
+          "exp": "रॉलेट एक्ट 1919 ने बिना मुकदमे के हिरासत जैसी दमनकारी शक्तियाँ ब्रिटिश सरकार को दी थीं। (SSC CHSL 2024, 9 Jul, Shift 1)"
+        },
+        {
+          "q": "गदर पार्टी की स्थापना किस वर्ष हुई थी?",
+          "options": [
+            "1913",
+            "1910",
+            "1901",
+            "1905"
+          ],
+          "ans": 0,
+          "exp": "गदर पार्टी की स्थापना 1913 में अमेरिका में भारतीय क्रांतिकारियों ने की थी। (SSC CHSL 2024, 3 Jul, Shift 1)"
+        },
+        {
+          "q": "भारतीय राष्ट्रीय सेना (INA) के प्रमुख नेता कौन थे?",
+          "options": [
+            "रवींद्रनाथ टैगोर",
+            "सुभाष चंद्र बोस",
+            "चित्तरंजन दास",
+            "अवनींद्रनाथ टैगोर"
+          ],
+          "ans": 1,
+          "exp": "सुभाष चंद्र बोस ने आजाद हिंद फौज का नेतृत्व किया और स्वतंत्रता संघर्ष में महत्वपूर्ण भूमिका निभाई। (SSC CHSL 2024, 2 Jul, Shift 1)"
+        },
+        {
+          "q": "31 अक्टूबर 1940 को व्यक्तिगत सत्याग्रह के दौरान किसे गिरफ्तार किया गया था?",
+          "options": [
+            "सरदार वल्लभभाई पटेल",
+            "सैफुद्दीन किचलू",
+            "जवाहरलाल नेहरू",
+            "सुभाष चंद्र बोस"
+          ],
+          "ans": 2,
+          "exp": "जवाहरलाल नेहरू व्यक्तिगत सत्याग्रह के शुरुआती सत्याग्रहियों में थे और उन्हें अक्टूबर 1940 में गिरफ्तार किया गया था। (SSC CHSL 2024, 1 Jul, Shift 4)"
+        },
+        {
+          "q": "1909 के मॉर्ले-मिंटो सुधारों के अंतर्गत मुसलमानों को कौन-सी सुविधा प्रदान की गई थी?",
+          "options": [
+            "सार्वभौमिक मताधिकार",
+            "सार्वजनिक सेवा में आरक्षण",
+            "पृथक निर्वाचन मंडल",
+            "पूर्ण स्वराज"
+          ],
+          "ans": 2,
+          "exp": "भारतीय परिषद अधिनियम 1909 के अंतर्गत मुसलमानों के लिए पृथक निर्वाचन मंडल की व्यवस्था की गई थी। (SSC CGL 2024, 11 Sep, Shift 3)"
+        },
+        {
+          "q": "पिट्स इंडिया एक्ट 1784 को किस अन्य नाम से जाना जाता है?",
+          "options": [
+            "पूर्ण नियंत्रण प्रणाली",
+            "आधा रोटी प्रणाली (Half-Loaf System)",
+            "स्थायी बंदोबस्त",
+            "दोहरी शासन प्रणाली"
+          ],
+          "ans": 1,
+          "exp": "पिट्स इंडिया एक्ट ने कंपनी के व्यापारिक और राजनीतिक कार्यों पर अलग-अलग नियंत्रण की व्यवस्था की। इसे 'आधा रोटी प्रणाली' (Half-Loaf System) इसलिए कहा गया क्योंकि इसने न तो ब्रिटिश सरकार को पूर्ण नियंत्रण दिया और न ही कंपनी को पूर्ण स्वतंत्रता। (SSC CGL 2024, 19 Sep, Shift 3)"
+        },
+        {
+          "q": "भारत से धन के निकास (Drain of Wealth) का सिद्धांत किसने दिया था?",
+          "options": [
+            "दादाभाई नौरोजी",
+            "लाला लाजपत राय",
+            "बदरुद्दीन तैयबजी",
+            "बाल गंगाधर तिलक"
+          ],
+          "ans": 0,
+          "exp": "दादाभाई नौरोजी ने ब्रिटिश शासन द्वारा भारत की संपत्ति के निरंतर बाहर जाने को धन निकास सिद्धांत के रूप में समझाया। (SSC CHSL 2024, 1 Jul, Shift 3)"
+        },
+        {
+          "q": "होम रूल लीग आंदोलन की स्थापना किसने की थी?",
+          "options": [
+            "गोपाल कृष्ण गोखले और महात्मा गांधी",
+            "बाल गंगाधर तिलक और एनी बेसेंट",
+            "लाला लाजपत राय और बिपिन चंद्र पाल",
+            "दादाभाई नौरोजी और फिरोजशाह मेहता"
+          ],
+          "ans": 1,
+          "exp": "1916 में बाल गंगाधर तिलक और एनी बेसेंट ने अलग-अलग होम रूल लीग स्थापित की थीं। (SSC CGL 2024, 11 Sep, Shift 1)"
+        },
+        {
+          "q": "1911 में किस विभाजन को रद्द कर दिया गया था?",
+          "options": [
+            "बर्मा",
+            "पंजाब",
+            "संयुक्त प्रांत",
+            "बंगाल"
+          ],
+          "ans": 3,
+          "exp": "1905 में लॉर्ड कर्जन द्वारा किया गया बंगाल विभाजन 1911 में रद्द कर दिया गया था। (SSC MTS 2024, 4 Nov, Evening Shift)"
+        },
+        {
+          "q": "वी. ओ. चिदंबरम पिल्लई ने स्वदेशी आंदोलन के दौरान कौन-सी कंपनी स्थापित की थी?",
+          "options": [
+            "स्वदेशी कॉटन मिल्स",
+            "स्वदेशी स्टीम नेविगेशन कंपनी",
+            "स्वदेशी बैंक",
+            "स्वदेशी टेक्सटाइल मिल्स"
+          ],
+          "ans": 1,
+          "exp": "वी. ओ. चिदंबरम पिल्लई ने ब्रिटिश जहाजरानी को चुनौती देने के लिए स्वदेशी स्टीम नेविगेशन कंपनी स्थापित की थी। (SSC CGL 2025, 22 Sep, Shift 3)"
+        }
+      ]
+    }
+  ]
+}
